@@ -1,6 +1,6 @@
 # Security policy
 
-GitHub **profile README hub** for [T-Py-T](https://github.com/T-Py-T). Portfolio narrative: [README.md](README.md). Terms: [LICENSE](LICENSE).
+GitHub **profile README hub** for [T-Py-T](https://github.com/T-Py-T). Profile overview: [README.md](README.md). Terms: [LICENSE](LICENSE).
 
 ## Supported versions
 
@@ -16,7 +16,7 @@ Include the affected file, expected behavior, and a minimal description of the c
 
 ### Other T-Py-T repositories
 
-Proof repos and labs linked from the README are separate codebases with their own issue trackers. Report a vulnerability in **that** repository—its Security tab, `SECURITY.md`, or published maintainer contact—not only through this profile hub.
+Projects and labs linked from [README.md](README.md) are separate codebases with their own issue trackers. Report a vulnerability in **that** repository—its Security tab, `SECURITY.md`, or published maintainer contact—not only through this profile hub.
 
 ## Scope & boundaries
 
@@ -28,4 +28,5 @@ Do not commit credentials, private contact details beyond the published reportin
 
 | Doc | Role |
 |-----|------|
-| [LICENSE](LICENSE) | MIT terms for this repo |
+| [README.md](README.md) | Profile overview and repository catalog |
+| [LICENSE](LICENSE) | MIT terms for this repository |
